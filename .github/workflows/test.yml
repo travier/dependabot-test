@@ -4,8 +4,8 @@
 name: "Fake workflow to use for dependabot updates of GitHub Actions"
 
 # Fake trigger. Do not use
-# on:
-#   workflow_dispatch:
+on:
+  workflow_dispatch:
 
 jobs:
   foo:
