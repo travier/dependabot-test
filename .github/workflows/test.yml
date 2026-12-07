@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: Timothée Ravier <tim@siosm.fr>
+# SPDX-License-Identifier: CC0-1.0
+
+name: "Fake workflow to use for dependabot updates of GitHub Actions"
+
+# Fake trigger. Do not use
+# on:
+#   workflow_dispatch:
+
+jobs:
+  foo:
+    runs-on: "ubuntu-26.04"
+    steps:
+      - uses: actions/checkout@v6
